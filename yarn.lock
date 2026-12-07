@@ -1722,10 +1722,10 @@
   resolved "https://registry.yarnpkg.com/@react-native-community/netinfo/-/netinfo-7.1.3.tgz#518d753a9ac08f1e59562c5d4168193584fd7329"
   integrity sha512-E8q3yuges6NYhrXBDQdzwCnG0bBQXATRjs6fpTjRJ37nURmdpe4HLq1awvooG4ymGTpZhrx4elcs/aUM7PTgrA==
 
-"@react-native-picker/picker@2.2.1":
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/@react-native-picker/picker/-/picker-2.2.1.tgz#32b9f540d8e88a73d8856f73cca88251cecb9614"
-  integrity sha512-EC7yv22QLHlTfnbC1ez9IUdXTOh1W31x96Oir0PfskSGFFJMWWdLTg4VrcE2DsGLzbfjjkBk123c173vf2a5MQ==
+"@react-native-picker/picker@2.13.4":
+  version "2.13.4"
+  resolved "https://registry.yarnpkg.com/@react-native-picker/picker/-/picker-2.13.4.tgz#68f79af1d82f7a6d569122c3b4814561b16f1170"
+  integrity sha512-728Gj1k+Yc36kImrMQtYABAIL3n7wgKTK/E0fl9WYEoS3+w+TBiEcZuR8mtIrYy4iQ/adAdiCtX9v2Bf4JFAhg==
 
 "@react-native/assets@1.0.0":
   version "1.0.0"
